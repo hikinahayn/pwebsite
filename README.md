@@ -1,5 +1,9 @@
 # Pihopa LLC — Website
 
+> **This private repository is the canonical copy** (2026-08-30). The original
+> `hikinahayn/pwebsite` was created public by mistake; only its owner can change
+> its visibility. Featured product: **OpsThreat AI** (Paradise Intelligence Group).
+
 Static marketing site for **Pihopa LLC** (a SAM-registered Hawaii company) and its
 technology brand **Paradise Intelligence Group**. Built to serve as the public
 company website for Apple Developer Program organization verification.

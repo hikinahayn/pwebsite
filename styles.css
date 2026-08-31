@@ -4,21 +4,24 @@
    ========================================================= */
 
 :root {
-  /* Brand palette — deep ocean navy + Pacific teal, restrained accents */
-  --navy-900: #0b1f33;
-  --navy-800: #10293f;
-  --navy-700: #163650;
-  --teal-600: #0d7a8a;
-  --teal-500: #109cae;
-  --teal-400: #35b6c6;
-  --sand-100: #f6f4ef;
-  --sand-200: #ece7dd;
-  --ink-900: #14212e;
-  --ink-700: #33475b;
-  --ink-500: #5b6b7a;
-  --line: #e2e6ea;
-  --white: #ffffff;
-  --gold: #c9a35a;
+  /* Brand palette — the OpsThreat AI jet-age language, tokens verbatim
+     from the product (app/lib/theme.dart): night navy + Pan-Am azure +
+     gold on dark, paper-chart cream + bronze in the light. */
+  --navy-900: #030C16;   /* product nightDeep */
+  --navy-800: #06182A;   /* product night */
+  --navy-700: #0D2438;   /* one step lifted from night */
+  --teal-600: #1C4B6E;   /* product azureDim */
+  --teal-500: #4C9BD1;   /* product azure */
+  --teal-400: #8CCBF2;   /* product azureBright */
+  --sand-100: #F2EDE3;   /* product day paper */
+  --sand-200: #E6DECB;   /* product day paper, deep */
+  --ink-900: #243240;    /* product day ink */
+  --ink-700: #3A4C5E;
+  --ink-500: #5E7183;
+  --line: #DDD4C2;       /* hairline on paper */
+  --white: #EAF2F8;      /* product cream — ink on night */
+  --gold: #E8C07D;       /* product gold — on dark surfaces */
+  --bronze: #6B4A22;     /* product day gold (ratified 08-23) — on paper */
 
   --maxw: 1120px;
   --radius: 10px;
@@ -69,8 +72,8 @@ p { margin: 0 0 1.1em; color: var(--ink-700); }
   border: 1.5px solid transparent;
   transition: transform 0.15s ease, background 0.2s ease, box-shadow 0.2s ease;
 }
-.btn-primary { background: var(--teal-600); color: var(--white); }
-.btn-primary:hover { background: var(--teal-500); color: var(--white); transform: translateY(-1px); box-shadow: var(--shadow-md); }
+.btn-primary { background: var(--gold); color: var(--navy-900); }
+.btn-primary:hover { background: #F0D096; color: var(--navy-900); transform: translateY(-1px); box-shadow: var(--shadow-md); }
 .btn-ghost { background: transparent; color: var(--white); border-color: rgba(255,255,255,0.5); }
 .btn-ghost:hover { background: rgba(255,255,255,0.1); color: var(--white); }
 .btn-dark { background: var(--navy-900); color: var(--white); }
@@ -96,7 +99,7 @@ p { margin: 0 0 1.1em; color: var(--ink-700); }
   box-shadow: var(--shadow-sm);
 }
 .brand-name { font-weight: 800; color: var(--navy-900); font-size: 1.12rem; letter-spacing: -0.02em; }
-.brand-name small { display: block; font-size: 0.68rem; font-weight: 600; color: var(--teal-600); letter-spacing: 0.08em; text-transform: uppercase; }
+.brand-name small { display: block; font-size: 0.68rem; font-weight: 600; color: var(--teal-600); letter-spacing: 0.14em; text-transform: uppercase; }
 
 .nav-links { display: flex; align-items: center; gap: 30px; list-style: none; margin: 0; padding: 0; }
 .nav-links a { color: var(--ink-700); font-weight: 600; font-size: 0.96rem; padding: 6px 0; position: relative; }

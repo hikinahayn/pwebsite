@@ -24,10 +24,10 @@
   --bronze: #6B4A22;     /* product day gold (ratified 08-23) — on paper */
 
   --maxw: 1120px;
-  --radius: 10px;
+  --radius: 6px;
   --shadow-sm: 0 1px 2px rgba(11, 31, 51, 0.06), 0 2px 8px rgba(11, 31, 51, 0.06);
   --shadow-md: 0 6px 24px rgba(11, 31, 51, 0.10);
-  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-sans: "Jost", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --font-serif: "Georgia", "Times New Roman", serif;
 }
 
@@ -266,3 +266,48 @@ p { margin: 0 0 1.1em; color: var(--ink-700); }
   .cta-band { padding: 40px 24px; }
   .panel { padding: 30px 24px; }
 }
+
+
+/* ===== Retro-future pass (OpsThreat AI jet-age language) ================= */
+h1, h2 { font-family: "Jost", var(--font-sans); text-transform: uppercase; letter-spacing: 0.045em; font-weight: 600; }
+h3 { font-family: "Jost", var(--font-sans); letter-spacing: 0.02em; }
+.nav-links a { text-transform: uppercase; font-size: 0.8rem; letter-spacing: 0.14em; font-weight: 500; }
+.btn { text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.8rem; border-radius: 4px; font-weight: 600; }
+.eyebrow { letter-spacing: 0.28em; }
+
+/* Hero = the night chart: vignette to nightDeep, graticule globe at right. */
+.hero { position: relative; overflow: hidden;
+  background: radial-gradient(120% 130% at 28% 18%, #0D2438 0%, #06182A 52%, #030C16 100%); }
+.hero-globe { position: absolute; right: -140px; top: 50%; transform: translateY(-50%);
+  width: 620px; max-width: 70vw; opacity: 0.9; z-index: 1; pointer-events: none; }
+@media (max-width: 860px) { .hero-globe { opacity: 0.35; } }
+
+/* Hero badges -> provenance chips (the map's chip furniture). */
+.hero-badge { border: 1px solid rgba(140, 203, 242, 0.22); border-radius: 6px;
+  padding: 10px 14px; background: rgba(234, 242, 248, 0.04);
+  text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.72rem; }
+.hero-badge strong { font-family: "Jost", var(--font-sans); letter-spacing: 0.06em; }
+.hero-badges { border-top: none; gap: 14px; }
+
+/* Cards: hairline + a gold route-rule on hover. */
+.card { border: 1px solid var(--line); border-top: 2px solid transparent; transition: border-color .2s ease; }
+.card:hover { border-top-color: var(--gold); }
+
+/* Dark panels: night surface + azure hairline + faint graticule. */
+.panel, .section.dark { border: 1px solid rgba(76, 155, 209, 0.25); }
+.section.dark, .page-hero {
+  background:
+    repeating-linear-gradient(0deg, transparent 0 46px, rgba(28, 75, 110, 0.35) 46px 47px),
+    repeating-linear-gradient(90deg, transparent 0 46px, rgba(28, 75, 110, 0.35) 46px 47px),
+    radial-gradient(120% 130% at 30% 20%, #0D2438 0%, #06182A 55%, #030C16 100%);
+}
+
+/* The engine's status ladder on the product card. */
+.status-ladder { display: flex; align-items: center; flex-wrap: wrap; gap: 14px;
+  margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); }
+.status-note { text-transform: uppercase; letter-spacing: 0.18em; font-size: 0.68rem; color: var(--ink-500); margin-right: 4px; }
+.status { display: inline-flex; align-items: center; gap: 7px;
+  text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.72rem; color: var(--ink-700); }
+.status i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+/* Caps need lateral room: widen the hero measure, temper the size. */
+.hero h1 { max-width: 24ch; font-size: clamp(2rem, 4.4vw, 3.1rem); line-height: 1.14; }
